@@ -11,7 +11,71 @@ body {
     color: #333333;
 }
 
-/* designing the header and banner */
+/* this is work for page 1 */
+/* styling the header of content on page 1 */
+.brand-area {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.brand-slogan {
+    font-size: 1rem;
+}
+
+.store-header h1 {
+    font-size: 3.5rem;
+    margin: 0;
+}
+/* split the mid-content of page 1 into 2 columns, category-panel and banner-stack */
+.landing-layout {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+/* styling the category-panel */
+/* remove default list styles */
+.category-panel ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: 175px;
+}
+
+/* style each list item as a tab base */
+.category-panel li {
+    width: 100%;
+}
+
+/* style the clickable text box into a solid tab button */
+.category-panel a {
+    display: block;
+    text-decoration: none;
+    color: #111111;
+    background-color: transparent;
+    padding: 8px 18px; 
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* hover effect over the category item tabs */
+.category-panel a:hover {
+    background-color: #dcdcdc;
+    color: #333333;
+}
+
+.category-panel h3 {
+    margin-bottom: 8px;
+}
+
+/* this is work for page 2, designing the header and banner */
 .page-title {
     width: 100%;
     position: relative;
@@ -94,4 +158,9 @@ body {
 
 .to-cart-btn:hover {
     background-color: #333333;
+}
+
+/* toggling page visibility */
+.hidden {
+    display: none !important;
 }
