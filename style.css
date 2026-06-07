@@ -21,24 +21,42 @@ body {
 }
 
 .brand-slogan {
-    font-size: 1rem;
+    font-size: 3rem;
+    font-weight: 650;
+}
+
+.brand-logo {
+    width: 450px;
+    height: 350px;
+    padding: 30px;
 }
 
 .store-header h1 {
-    font-size: 3.5rem;
-    margin: 0;
+    font-size: 1.8rem;
+    margin-left: 20px;
 }
 /* split the mid-content of page 1 into 2 columns, category-panel and banner-stack */
 .landing-layout {
     display: flex;
     flex-direction: row;
     gap: 50px;
-    margin-top: 30px;
-    align-items: flex-start;
+    margin-top: 10px;
+    margin-left: 20px;
+    align-items: stretch;
+
+    min-height: 80vh;
 }
 
 /* styling the category-panel */
 /* remove default list styles */
+.category-panel {
+    background-color: #eeeeee;
+    width: 230px;
+    flex-shrink: 0;
+    
+    height: auto;
+}
+
 .category-panel ul {
     list-style: none;
     padding: 0;
@@ -46,7 +64,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 0;
-    width: 175px;
+    width: 100%;
 }
 
 /* style each list item as a tab base */
@@ -60,7 +78,7 @@ body {
     text-decoration: none;
     color: #111111;
     background-color: transparent;
-    padding: 8px 18px; 
+    padding: 8px 30px; 
     font-size: 0.95rem;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -73,6 +91,72 @@ body {
 
 .category-panel h3 {
     margin-bottom: 8px;
+    margin-top: 10px;
+    padding-left: 15px;
+}
+
+/* styling the banner-stack */
+.banner-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    margin-top: 10px;
+}
+
+.collection-banner {
+    position: relative;
+    width: 600px;
+    height: 100px;
+    background-color: #222222;
+    cursor: pointer;
+    overflow: hidden;
+
+    transition: background 0.2s ease;
+
+    object-fit: cover;
+}
+
+.collection-banner:hover .banner-content{
+    background-color: rgba(212, 212, 212, 0.25);
+}
+
+.banner-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    padding: 30px;
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.banner-content h2 {
+    font-size: 1.8rem;
+    letter-spacing: 0.25px;
+}
+
+/* adding images for the banners */
+.banner-a {
+    background-image: url('images/collection-image.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-b {
+    background-image: url('images/banner-b.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-c {
+    background-image: url('images/banner-c.png');
+    background-size: cover;
+    background-position: center;
 }
 
 /* this is work for page 2, designing the header and banner */
