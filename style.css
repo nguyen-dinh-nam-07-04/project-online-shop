@@ -18,6 +18,9 @@ body {
     align-items: center;
     gap: 8px;
     margin-bottom: 10px;
+
+    /*turn cursor into pointer when hover on this area*/
+    cursor: pointer;
 }
 
 .brand-slogan {
@@ -31,7 +34,7 @@ body {
     padding: 30px;
 }
 
-.store-header h1 {
+.page-1-landing h1 {
     font-size: 1.8rem;
     margin-left: 20px;
 }
@@ -142,7 +145,7 @@ body {
 
 /* adding images for the banners */
 .banner-a {
-    background-image: url('images/collection-image.webp');
+    background-image: url('images/banner-a.png');
     background-size: cover;
     background-position: center;
 }
@@ -164,6 +167,12 @@ body {
     width: 100%;
     position: relative;
     margin-bottom: 40px;
+}
+
+.page-title h2 {
+    padding-left: 20px;
+    padding-bottom: 10px;
+    font-size: 1.8rem;
 }
 
 .banner-image {
@@ -198,7 +207,7 @@ body {
 }
 
 .product-card:hover {
-    transform: translateY(-5px);
+    /*transform: translateY(-5px);*/
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 
@@ -230,8 +239,8 @@ body {
 
 /* styling the add-to-cart buttons */
 .to-cart-btn {
-    background-color: #111111;
-    color: #ffffff;
+    background-color: #d1d1d1;
+    color: #1a1a1a;
     border: none;
     padding: 12px;
     font-weight: 600;
@@ -241,7 +250,7 @@ body {
 }
 
 .to-cart-btn:hover {
-    background-color: #333333;
+    background-color: #ececec;
 }
 
 /* toggling page visibility */
